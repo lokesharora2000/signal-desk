@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-bg: 247 245 240;
+  --color-surface: 255 255 255;
+  --color-surface-2: 239 236 227;
+  --color-ink: 26 29 34;
+  --color-ink-2: 86 91 99;
+  --color-muted: 139 143 151;
+  --color-line: 226 223 214;
+  --color-accent: 27 143 156;
+}
+
+.dark {
+  --color-bg: 11 14 18;
+  --color-surface: 18 22 28;
+  --color-surface-2: 23 28 36;
+  --color-ink: 231 234 238;
+  --color-ink-2: 154 163 175;
+  --color-muted: 98 107 120;
+  --color-line: 35 42 52;
+  --color-accent: 79 208 221;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  @apply bg-canvas text-ink font-sans transition-colors duration-200;
+}
+
+.tnum {
+  font-variant-numeric: tabular-nums;
+}
